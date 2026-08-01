@@ -2,7 +2,7 @@
 const cover = document.getElementById('cover');
 const openBtn = document.getElementById('openBtn');
 document.body.style.overflow = 'hidden';
-openBtn.addEventListener('click', () => {
+oopenBtn.addEventListener('click', () => {
   cover.classList.add('open');
   document.body.style.overflow = 'auto';
   playHeroEntrance();
